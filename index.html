@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="robots" content="noindex">
+<title>Menü</title>
+<link rel="stylesheet" href="kiosk.css">
+</head>
+<body>
+<div id="sahne" class="sahne">
+  <header class="ust">
+    <button class="logo-dugme" data-act="gizli" aria-label="Logo"><img class="logo" src="g/logo.png" alt=""></button>
+    <div class="ust-bilgi">
+      <span class="ust-etiket" data-t="saatler"></span>
+      <span class="ust-saat" id="saat"></span>
+    </div>
+    <div class="dil" id="dil">
+      <button class="dil-dugme" data-act="dil" data-dil="tr">TR</button>
+      <button class="dil-dugme" data-act="dil" data-dil="en">EN</button>
+    </div>
+  </header>
+
+  <nav class="ray" id="ray">
+    <div class="ray-liste" id="rayListe"></div>
+    <span class="ray-gosterge" id="rayGosterge"></span>
+  </nav>
+
+  <main class="icerik">
+    <div class="kat-bas">
+      <h1 class="kat-ad" id="katAd"></h1>
+      <p class="kat-acik" id="katAcik"></p>
+      <span class="alt-sayac" id="sayac"></span>
+    </div>
+    <div class="sayfalar" id="sayfalar"></div>
+    <div class="alt">
+      <button class="alt-dugme" data-act="geri" id="geriDugme">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg>
+        <span id="geriYazi"></span>
+      </button>
+      <button class="alt-dugme alt-ileri" data-act="ileri" id="ileriDugme">
+        <span id="ileriYazi"></span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+    </div>
+  </main>
+
+  <section class="detay" id="detay" aria-hidden="true">
+    <div class="detay-gorsel" id="detayGorselKutu"><img id="detayGorsel" alt=""></div>
+    <div class="detay-govde" id="detayGovde"></div>
+    <div class="detay-alt">
+      <button class="detay-dugme" data-act="onceki-urun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg><span data-t="onceki"></span></button>
+      <button class="detay-dugme detay-kapat" data-act="kapat"><span data-t="kapat"></span></button>
+      <button class="detay-dugme" data-act="sonraki-urun"><span data-t="sonraki"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+    </div>
+  </section>
+
+  <section class="vitrin" id="vitrin">
+    <img class="vitrin-logo" src="g/logo.png" alt="">
+    <div class="vitrin-sahne">
+      <img class="vitrin-img" id="vitrinA" alt="">
+      <img class="vitrin-img" id="vitrinB" alt="">
+    </div>
+    <div class="vitrin-metin">
+      <span class="vitrin-kat" id="vitrinKat"></span>
+      <span class="vitrin-ad" id="vitrinAd"></span>
+      <span class="vitrin-fiyat" id="vitrinFiyat"></span>
+    </div>
+    <p class="vitrin-katlar" id="vitrinKatlar"></p>
+    <div class="vitrin-cagri">
+      <span class="vitrin-cagri-tr">Menüyü incelemek için ekrana dokunun</span>
+      <span class="vitrin-cagri-en">Touch the screen to browse the menu</span>
+    </div>
+  </section>
+
+  <section class="ayar" id="ayar"></section>
+  <div class="hata" id="hata"></div>
+</div>
+<script src="veri.js"></script>
+<script src="kiosk.js"></script>
+</body>
+</html>
